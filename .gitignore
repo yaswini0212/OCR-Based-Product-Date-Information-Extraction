@@ -1,0 +1,20 @@
+# Gradle build output
+.gradle/
+build/
+out/
+
+# IntelliJ files
+.idea/
+*.iml
+
+# Generated OCR datasets
+dataset/
+samples/
+outputs/
+
+# Trained model binaries
+models/
+
+# OS files
+.DS_Store
+Thumbs.db
